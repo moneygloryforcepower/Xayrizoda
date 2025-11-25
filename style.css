@@ -1,0 +1,121 @@
+    .navbar {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .navbar-logo {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .navbar-logo img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .navbar-logo h1 {
+        color: #DE2E54;
+    }
+
+    a {
+        text-decoration: none;
+        font-size: 25px;
+
+    }
+
+    ul {
+        list-style: none;
+        display: flex;
+        justify-content: space-around;
+        gap: 100px;
+    }
+
+    li {
+        display: flex;
+        justify-content: space-around;
+
+    }
+
+    button {
+        padding: 7px 10px;
+        border-radius: 8px red;
+        color: #DE2E54;
+        background-color: white;
+
+    }
+
+    .header-block {
+        background-image: url('./doc.png');
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        height: 90vh;
+    }
+
+    .main-block img {
+        width: 200px;
+    }
+
+    iframe {
+        padding: 0px 70px;
+    }
+
+    .input input {
+        width: 370px;
+        text-align: center;
+        border-radius: 15px;
+        width: 300px;
+        margin-left: 80px;
+        margin-top: 20px;
+        border: solid 1px;
+        border-color: gainsboro;
+
+    }
+
+    .input button {
+        border-radius: 10px;
+        background-color: #38CC8B;
+        width: 300px;
+        margin-left: 100px;
+        margin-top: 13px;
+        color: white;
+        border: none;
+
+    }
+
+    .foot {
+        background-color: black;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 80px;
+
+    }
+
+    ul {
+        display: flex;
+    }
+
+    .footer-block {
+        padding-bottom: 60px;
+    }
+
+    .karta {
+        border-radius: 12%;
+    }
+
+    .qabul {
+        padding: 7px 10px;
+        border-radius: 8px;
+        color: white;
+        transition: 0.2s;
+        background-color: #de2e54;
+        border-color: #de2e54;
+    }
+
+    .qabul:hover {
+        background-color: #38CC8B;
+        border-color: #38CC8B;
+    }
